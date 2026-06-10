@@ -1,0 +1,51 @@
+crie o nome de 10 pessoas e crie caracteristicas delas (cabelo,idade,altura,peso,etc)
+
+Ana Beatrtiz 
+idade: 20      altura: 1,70
+peso: 55        sexo: feminino
+profissao: estudante de medicina 
+
+Isabele 
+idade: 10   altura: 1,45
+peso: 35    sexo: feminino
+profissao: estudante do ensino fundamental
+
+Rodrigo
+idade: 27   altura: 1,72
+peso: 58    sexo: masculino
+profissao: medico
+
+Ana Clara
+idade: 19     altura: 1,50
+peso: 45        sexo: feminino
+profissao: estudante 
+
+Isadora
+idade: 12   altura: 1,55
+peso: 35    sexo: feminino
+profissao: estudante do ensino fundamental
+
+vitor Hugo
+idade: 20   altura: 1,74
+peso: 42    sexo: masculino
+profissao: empresario
+
+Eduarda
+idade: 16      altura: 1,65
+peso: 57        sexo: feminino
+profissao: jovem aprendiz 
+
+Rihanna
+idade: 15  altura: 1,50
+peso: 35    sexo: feminino
+profissao: estudante
+
+Felipe
+idade: 28  altura: 1,72
+peso: 58    sexo: masculino
+profissao: estudante de nutricao
+
+Diego 
+idade: 20      altura: 1,70
+peso: 55        sexo: masculino
+profissao: gerente de uma empresa
